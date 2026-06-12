@@ -1,0 +1,105 @@
+{
+    "updated_at": "2026-06-12T19:09:41",
+    "map": {
+        "content": {
+            "left": 1570,
+            "top": 41,
+            "width": 341,
+            "height": 190
+        },
+        "panel": {
+            "left": 1566,
+            "top": 23,
+            "width": 351,
+            "height": 212
+        }
+    },
+    "player": {
+        "found": true,
+        "source": "template",
+        "rel": {
+            "x": 164,
+            "y": 87
+        },
+        "abs": {
+            "x": 1734,
+            "y": 128
+        },
+        "score": 1.0
+    },
+    "markers": [
+        {
+            "template": "map_shovel",
+            "action": "walk",
+            "priority": 100,
+            "score": 1.0,
+            "rel": {
+                "x": 171,
+                "y": 66
+            },
+            "abs": {
+                "x": 1741,
+                "y": 107
+            },
+            "delta_from_player": {
+                "dx": 7,
+                "dy": -21
+            },
+            "distance": 22.135943621178654,
+            "size": {
+                "width": 11,
+                "height": 11
+            },
+            "reached": false
+        },
+        {
+            "template": "map_shovel",
+            "action": "walk",
+            "priority": 100,
+            "score": 1.0,
+            "rel": {
+                "x": 199,
+                "y": 94
+            },
+            "abs": {
+                "x": 1769,
+                "y": 135
+            },
+            "delta_from_player": {
+                "dx": 35,
+                "dy": 7
+            },
+            "distance": 35.6931365951495,
+            "size": {
+                "width": 11,
+                "height": 11
+            },
+            "reached": false
+        }
+    ],
+    "total_markers": 2,
+    "next_target": {
+        "template": "map_shovel",
+        "action": "walk",
+        "priority": 100,
+        "score": 1.0,
+        "rel": {
+            "x": 171,
+            "y": 66
+        },
+        "abs": {
+            "x": 1741,
+            "y": 107
+        },
+        "delta_from_player": {
+            "dx": 7,
+            "dy": -21
+        },
+        "distance": 22.135943621178654,
+        "size": {
+            "width": 11,
+            "height": 11
+        },
+        "reached": false
+    }
+}

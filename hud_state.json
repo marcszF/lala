@@ -1,0 +1,38 @@
+{
+    "updated_at": "2026-06-12T19:09:41",
+    "battle": {
+        "found": true,
+        "panel": {
+            "left": 1562,
+            "top": 733,
+            "width": 180,
+            "height": 235
+        },
+        "content": {
+            "left": 1566,
+            "top": 751,
+            "width": 170,
+            "height": 213
+        },
+        "top_score": 1.0,
+        "bottom_score": 0.99
+    },
+    "map": {
+        "found": true,
+        "panel": {
+            "left": 1566,
+            "top": 23,
+            "width": 351,
+            "height": 212
+        },
+        "content": {
+            "left": 1570,
+            "top": 41,
+            "width": 341,
+            "height": 190
+        },
+        "top_score": 1.0,
+        "bottom_left_score": 1.0,
+        "bottom_right_score": 1.0
+    }
+}

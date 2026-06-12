@@ -1,0 +1,110 @@
+{
+    "map_bag": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_check": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_cross": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_exclamation": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_flag": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_greenarrowdown": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_greenarrowup": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_money": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_mouth": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_question_mark": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_reddown": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_redleft": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_redright": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_shovel": {
+        "enabled": true,
+        "action": "walk",
+        "priority": 100,
+        "description": "walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_skull": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_star": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_sword": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    },
+    "map_temple": {
+        "enabled": false,
+        "action": "undefined",
+        "priority": 100,
+        "description": "Defina aqui: walk, stand, box_point, start_lure, end_lure, check, ignore etc."
+    }
+}
